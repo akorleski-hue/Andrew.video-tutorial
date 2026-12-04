@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Embed a YouTube Video</title>
+  <!-- Links this HTML page to your external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>How to Embed a Video into a Website</h1>
+    <p>A step-by-step guide to adding a YouTube video to an HTML webpage.</p>
+  </header>
+
+  <main>
+    <!-- Step 1 -->
+    <section class="step-card">
+      <h2>Step 1: Click the Share Button</h2>
+      <p>Open the YouTube video you want to embed. Below the video player, find and click the <strong>Share</strong> button.</p>
+      <img src="step1-share.png" alt="Cropped screenshot of the YouTube Share button">
+    </section>
+
+    <!-- Step 2 -->
+    <section class="step-card">
+      <h2>Step 2: Select the Embed Option</h2>
+      <p>In the Share menu that pops up, click the circular <strong>Embed</strong> icon (labeled with <code>&lt;&gt;</code>) on the far left.</p>
+      <img src="step2-embed.png" alt="Cropped screenshot of the Embed icon in the Share menu">
+    </section>
+
+    <!-- Step 3 -->
+    <section class="step-card">
+      <h2>Step 3: Copy the Embed Code</h2>
+      <p>A box showing an <code>&lt;iframe&gt;</code> HTML tag will appear. Click the <strong>Copy</strong> button in the bottom right corner to copy the code.</p>
+      <img src="step3-copy.png" alt="Cropped screenshot of the iframe embed code and Copy button">
+    </section>
+
+    <!-- Step 4 -->
+    <section class="step-card">
+      <h2>Step 4: Paste the Code into Your HTML File</h2>
+      <p>Open your HTML file in your code editor and paste the <code>&lt;iframe&gt;</code> code inside the <code>&lt;body&gt;</code> where you want the video to show up.</p>
+      <img src="step4-paste.png" alt="Cropped screenshot of the iframe code pasted inside an HTML editor">
+    </section>
+
+    <!-- Final Embedded Video -->
+    <section class="video-result">
+      <h2>Final Result: Example Embedded Video</h2>
+      <p>Save your file and open it in a web browser to see your working video:</p>
+      
+      <div class="video-container">
+        <iframe width="560" height="315" src="https://youtube.com" title="Never-Before-Seen Wildlife Footage (Full Episode) | America the Beautiful | Nat Geo Animals" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Web Design Video Embedding Assignment</p>
+  </footer>
+
+</body>
+</html>
