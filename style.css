@@ -1,0 +1,93 @@
+/* =========================================
+   General Page Layout & Typography
+   ========================================= */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333333;
+}
+
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* =========================================
+   Tutorial Step Cards & Screenshots
+   ========================================= */
+.step-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.step-card h2 {
+  color: #0f172a;
+  margin-top: 0;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.step-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+code {
+  background-color: #e2e8f0;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* =========================================
+   Embedded Video Section
+   ========================================= */
+.video-result {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.video-container {
+  margin-top: 1rem;
+}
+
+.video-container iframe {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
