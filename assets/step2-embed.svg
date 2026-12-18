@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <rect width="900" height="230" fill="#fff"/>
+  <rect x="1" y="1" width="898" height="228" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="55" y="30" width="790" height="170" rx="12" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="82" y="66" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Share</text>
+  <circle cx="150" cy="132" r="43" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+  <text x="125" y="143" font-family="Courier New, monospace" font-size="38" font-weight="700" fill="#2563eb">&lt;&gt;</text>
+  <text x="210" y="127" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#0f172a">Embed</text>
+  <text x="210" y="155" font-family="Arial, sans-serif" font-size="16" fill="#64748b">Get HTML code for this video</text>
+  <rect x="80" y="72" width="470" height="115" rx="8" fill="#fff" fill-opacity=".01" stroke="#2563eb" stroke-width="3"/>
+</svg>

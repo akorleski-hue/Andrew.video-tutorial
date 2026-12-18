@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <rect width="900" height="260" fill="#0f172a"/>
+  <rect x="1" y="1" width="898" height="258" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="1" y="1" width="898" height="38" rx="8" fill="#e2e8f0"/>
+  <text x="20" y="27" font-family="Arial, sans-serif" font-size="15" fill="#334155">index.html  —  your code editor</text>
+  <text x="32" y="72" font-family="Courier New, monospace" font-size="16" fill="#64748b">&lt;body&gt;</text>
+  <text x="32" y="108" font-family="Courier New, monospace" font-size="16" fill="#64748b">  &lt;h1&gt;My Video&lt;/h1&gt;</text>
+  <rect x="18" y="125" width="864" height="80" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="32" y="154" font-family="Courier New, monospace" font-size="15" fill="#1e40af">  &lt;iframe src="https://www.youtube-nocookie.com/embed/jNQXAC9IVRw"</text>
+  <text x="32" y="182" font-family="Courier New, monospace" font-size="15" fill="#1e40af">          title="My embedded video" allowfullscreen&gt;&lt;/iframe&gt;</text>
+  <text x="32" y="224" font-family="Courier New, monospace" font-size="16" fill="#64748b">&lt;/body&gt;</text>
+</svg>
